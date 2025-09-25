@@ -1,4 +1,4 @@
-package Lesson06;
+package Lesson06.Practice;
 
 public class CarTest {
     public static void main(String[] args) {

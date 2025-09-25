@@ -1,4 +1,4 @@
-package Lesson06;
+package Lesson06.Practice;
 
 public class Car {
     private String brand;
